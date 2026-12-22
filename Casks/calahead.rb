@@ -1,6 +1,6 @@
 cask "calahead" do
-  version "0.9.9"
-  sha256 "74da176a6911e524354a95f514105628981d89a0894f493aecda84949d6367b3"
+  version "0.9.10"
+  sha256 "4df7a5299d4378fb3ef20d927d20468f9e25a84473868b373697543c2c876e55"
 
   url "https://github.com/todgeo/CalAhead/releases/download/v#{version}/CalAhead-#{version}-arm64.zip"
   name "CalAhead"
